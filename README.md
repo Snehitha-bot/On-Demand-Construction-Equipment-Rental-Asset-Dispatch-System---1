@@ -201,8 +201,5 @@ This project applies Design Thinking and Innovation concepts.
 
 ## Contributors
 
-Add your team members' names and GitHub profiles here.
+Team Members - M.Annie Spandana,A.Deepak Sai,K.Lakshmi Snehitha
 
-## License
-
-This project is developed for academic and educational purposes.
